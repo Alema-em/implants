@@ -89,6 +89,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         content:
           "Premium ceramic planters curated by Implants Nursery. Packed in Bareilly, shipped across India.",
       },
+      {
+        property: "og:image",
+        content: "https://implants-vert.vercel.app/products/arka-urn/arka-urn-space-living.png",
+      },
+      {
+        name: "twitter:image",
+        content: "https://implants-vert.vercel.app/products/arka-urn/arka-urn-space-living.png",
+      },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
