@@ -8,13 +8,13 @@ import { SplitText } from "@/components/ui/motion";
 const trust = [
   { icon: Receipt, label: "GST inclusive", detail: BRAND.gstNote, tint: "bg-clay-soft" },
   { icon: Truck, label: "Pan-India shipping", detail: BRAND.shippingNote, tint: "bg-sage-soft" },
-  { icon: MapPin, label: "Packed in Bareilly", detail: "From Implants Nursery", tint: "bg-sand/40" },
+  { icon: MapPin, label: "Packed in Bareilly", detail: BRAND.nurseryCredit, tint: "bg-sand/40" },
   { icon: Lock, label: "Secure checkout", detail: "Prepaid via Razorpay", tint: "bg-clay-soft" },
 ];
 
 export function BrandIntro() {
   return (
-    <section className="brand-intro relative overflow-hidden border-y border-hairline bg-ivory">
+    <section id="story" className="brand-intro relative overflow-hidden border-y border-hairline bg-ivory">
       <div className="brand-intro__grain pointer-events-none absolute inset-0" aria-hidden />
       <div className="brand-intro__sage-wash pointer-events-none absolute top-0 right-0 h-full w-1/2" aria-hidden />
 
@@ -47,7 +47,7 @@ export function BrandIntro() {
               <div className="image-frame aspect-[4/5] overflow-hidden rounded-xl bg-muted ring-2 ring-sage/20">
                 <img
                   src={images.craft}
-                  alt="Hands working with clay at Implants Nursery"
+                  alt="Ceramic planter styled in a considered home"
                   loading="lazy"
                   width={900}
                   height={1125}
@@ -57,8 +57,8 @@ export function BrandIntro() {
               </div>
               <div className="brand-intro__float image-frame absolute -right-3 -bottom-6 aspect-[3/4] w-[42%] overflow-hidden rounded-lg shadow-xl ring-2 ring-clay/30 md:-right-6 md:-bottom-8 md:w-[38%]">
                 <img
-                  src={images.products.terra}
-                  alt="Terra ceramic planter"
+                  src={images.products.mehra}
+                  alt="Mehra ceramic planter"
                   loading="lazy"
                   width={500}
                   height={650}
@@ -66,9 +66,7 @@ export function BrandIntro() {
                 />
               </div>
               <p className="brand-intro__stamp" aria-hidden>
-                Implants
-                <br />
-                Nursery
+                IMPLANTS
               </p>
             </div>
           </Reveal>
@@ -76,15 +74,15 @@ export function BrandIntro() {
           <Reveal className="lg:col-span-7" delayMs={80}>
             <p className="eyebrow text-sage">The distinction</p>
             <h2 className="font-editorial mt-4 text-[2.25rem] leading-[1.06] text-charcoal md:text-5xl lg:text-[3.25rem]">
-              <SplitText text="We grow plants." baseDelayMs={80} stepMs={26} />
+              <SplitText text="Quiet forms." baseDelayMs={80} stepMs={26} />
               <br />
               <span className="text-clay italic">
-                <SplitText text="We curate objects." baseDelayMs={480} stepMs={30} />
+                <SplitText text="Considered homes." baseDelayMs={480} stepMs={30} />
               </span>
             </h2>
             <p className="mt-6 max-w-lg text-[14px] leading-relaxed text-charcoal/60 md:text-[15px]">
-              Two practices from the same family in {BRAND.city} — living things nurtured at the
-              nursery, and the ceramic vessels we choose to hold them in your home.
+              IMPLANTS is a ceramic line for rooms that feel intentional — vessels with presence,
+              packed in {BRAND.city} and shipped across India.
             </p>
 
             <div className="mt-8 flex flex-wrap items-center gap-4 md:mt-10">

@@ -7,7 +7,8 @@ export const Route = createFileRoute("/contact")({
 });
 
 function ContactPage() {
-  const whatsappDigits = BRAND.whatsapp || BRAND.supportPhone.replace(/\D/g, "");
+  const whatsappDigits = BRAND.whatsapp.replace(/\D/g, "");
+  const phoneDigits = BRAND.supportPhone.replace(/\D/g, "");
 
   return (
     <PolicyPage
@@ -21,28 +22,36 @@ function ContactPage() {
     >
       <PolicyPage.Section title="We're here to help">
         <PolicyPage.P>
-          Questions about your order, a product, or delivery? Reach our team at Implants Nursery,
-          Bareilly. We typically respond within one business day.
+          Questions about your order, a product, or delivery? Reach the IMPLANTS team in{" "}
+          {BRAND.city}. We typically respond within one business day.
         </PolicyPage.P>
       </PolicyPage.Section>
 
       <PolicyPage.Section title="Contact">
         <PolicyPage.P>
           <strong className="text-charcoal">Email:</strong>{" "}
-          <a href={`mailto:${BRAND.supportEmail}`} className="text-charcoal underline-offset-2 hover:underline">
+          <a
+            href={`mailto:${BRAND.supportEmail}`}
+            className="text-charcoal underline-offset-2 hover:underline"
+          >
             {BRAND.supportEmail}
           </a>
         </PolicyPage.P>
-        <PolicyPage.P>
-          <strong className="text-charcoal">Phone:</strong>{" "}
-          <a href={`tel:${BRAND.supportPhone.replace(/\s/g, "")}`} className="text-charcoal underline-offset-2 hover:underline">
-            {BRAND.supportPhone}
-          </a>
-        </PolicyPage.P>
+        {phoneDigits ? (
+          <PolicyPage.P>
+            <strong className="text-charcoal">Phone:</strong>{" "}
+            <a
+              href={`tel:${phoneDigits}`}
+              className="text-charcoal underline-offset-2 hover:underline"
+            >
+              {BRAND.supportPhone}
+            </a>
+          </PolicyPage.P>
+        ) : null}
         <PolicyPage.P>
           <strong className="text-charcoal">Hours:</strong> {BRAND.supportHours}
         </PolicyPage.P>
-        {whatsappDigits && (
+        {whatsappDigits ? (
           <PolicyPage.P>
             <strong className="text-charcoal">WhatsApp:</strong>{" "}
             <a
@@ -54,12 +63,12 @@ function ContactPage() {
               Message us
             </a>
           </PolicyPage.P>
-        )}
+        ) : null}
       </PolicyPage.Section>
 
-      <PolicyPage.Section title="Studio address">
+      <PolicyPage.Section title="Studio">
         <PolicyPage.P>
-          Implants Nursery
+          IMPLANTS
           <br />
           {BRAND.fullLocation}
         </PolicyPage.P>

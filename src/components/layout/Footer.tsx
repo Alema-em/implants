@@ -38,7 +38,7 @@ export function Footer() {
                 {BRAND.tagline}
               </p>
               <p className="mt-5 max-w-xs text-[13px] leading-relaxed text-ivory/60 md:mt-6 md:text-sm">
-                {BRAND.descriptor}. {BRAND.nurseryCredit}. Packed with care in {BRAND.fullLocation}.
+                {BRAND.descriptor}. {BRAND.nurseryCredit} in {BRAND.fullLocation}.
               </p>
               <p className="mt-4 text-[11px] text-ivory/45">{BRAND.gstNote}</p>
             </div>
@@ -67,13 +67,21 @@ export function Footer() {
                 { label: "Privacy", to: "/privacy" },
               ]}
             />
-            <FooterCol
-              title="Studio"
-              items={[
-                { label: "Our Story", to: "/#craft" },
-                { label: "Spaces", to: "/#spaces" },
-              ]}
-            />
+            <div>
+              <p className="text-[10px] tracking-[0.3em] text-ivory/50 uppercase">Studio</p>
+              <ul className="mt-4 space-y-3 text-[13px] text-ivory/80 md:mt-5 md:text-sm">
+                <li>
+                  <a href="/#story" className="transition-colors hover:text-ivory">
+                    Our Story
+                  </a>
+                </li>
+                <li>
+                  <a href="/#spaces" className="transition-colors hover:text-ivory">
+                    Spaces
+                  </a>
+                </li>
+              </ul>
+            </div>
           </div>
 
           <div className="mt-12 flex flex-col-reverse items-start justify-between gap-6 border-t border-ivory/15 pt-6 text-[10px] tracking-[0.2em] uppercase md:mt-20 md:flex-row md:items-center md:pt-8 md:text-[11px]">

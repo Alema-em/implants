@@ -8,7 +8,7 @@ const spaceHeroImages: Record<SpaceId, string> = {
   living: images.spaces.living,
   dining: images.spaces.dining,
   bath: images.spaces.bath,
-  bedroom: images.spaces.living,
+  bedroom: images.spaces.bedroom,
 };
 
 export function Spaces() {

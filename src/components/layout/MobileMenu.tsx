@@ -8,7 +8,7 @@ const menuItems = [
   { label: "Home", to: "/" as const },
   { label: "Planters", to: "/shop" as const },
   { label: "Track order", to: "/track" as const },
-  { label: "Our Story", href: "/#craft" },
+  { label: "Our Story", href: "/#story" },
   { label: "Contact", to: "/contact" as const },
 ];
 
@@ -82,13 +82,23 @@ export function MobileMenu({ open, onClose }: MobileMenuProps) {
         style={{ paddingBottom: "calc(env(safe-area-inset-bottom) + 1.5rem)" }}
       >
         <p className="max-w-sm text-xs leading-relaxed text-charcoal/55">
-          {BRAND.descriptor}. Curated by Implants Nursery, packed with care in {BRAND.location}.
+          {BRAND.descriptor}. {BRAND.nurseryCredit}.
         </p>
         <div className="mt-4 flex gap-5 text-[11px] tracking-[0.22em] text-charcoal uppercase">
-          <a href="#" className="transition-colors hover:text-clay">
+          <a
+            href={`https://instagram.com/${BRAND.instagram}`}
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors hover:text-clay"
+          >
             Instagram
           </a>
-          <a href="#" className="transition-colors hover:text-clay">
+          <a
+            href={`https://pinterest.com/${BRAND.pinterest}`}
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors hover:text-clay"
+          >
             Pinterest
           </a>
         </div>

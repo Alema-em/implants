@@ -9,7 +9,7 @@ export const homeValueProps = [
   {
     title: "Packed with care",
     description:
-      "Every piece is wrapped and boxed at Implants Nursery — built to travel across India safely.",
+      "Every piece is wrapped and boxed by hand — built to travel across India safely.",
   },
   {
     title: "Pan-India delivery",
@@ -59,9 +59,9 @@ export const homeReviews = [
     name: "Ananya R.",
     city: "Bengaluru",
     rating: 5,
-    title: "Quiet, beautiful, and well packed",
-    body: "The Terra planter arrived perfectly wrapped. It sits on our bookshelf and somehow makes the whole corner calmer.",
-    product: "Terra Planter",
+    title: "Quiet presence on the nightstand",
+    body: "The Mehra pot arrived perfectly wrapped. The buttoned seam is even better in person — it makes the whole corner feel calmer.",
+    product: "Mehra Pot",
     date: "March 2026",
   },
   {
@@ -69,9 +69,9 @@ export const homeReviews = [
     name: "Rohan K.",
     city: "Mumbai",
     rating: 5,
-    title: "Feels considered, not mass-produced",
-    body: "Ordered the Ora vessel for our entryway. The glaze is subtle, the scale is right, and delivery was faster than expected.",
-    product: "Ora Vessel",
+    title: "Looks considered, not mass-produced",
+    body: "Ordered the Arka urn for our living room. The Greek key band catches the light without shouting. Delivery was faster than expected.",
+    product: "Arka Urn",
     date: "February 2026",
   },
   {
@@ -79,14 +79,14 @@ export const homeReviews = [
     name: "Meera S.",
     city: "Jaipur",
     rating: 5,
-    title: "Worth the wait for something real",
-    body: "Love that it ships from Bareilly — you can tell someone actually looked at the piece before sending it. Already eyeing a second one.",
-    product: "Onda Planter",
+    title: "Cobalt that feels intentional",
+    body: "Sage looks rich on our dining table with a snake plant. You can tell someone actually looked at the piece before sending it.",
+    product: "Sage Cylinder",
     date: "January 2026",
   },
 ] as const;
 
 export const REVIEW_SUMMARY = {
   average: 4.9,
-  count: 128,
+  count: 24,
 } as const;

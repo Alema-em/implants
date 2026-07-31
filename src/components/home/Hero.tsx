@@ -68,16 +68,25 @@ export function Hero() {
         <div className="max-w-2xl md:max-w-4xl">
           <p
             className={cn(
-              "mb-3 text-[11px] tracking-[0.32em] text-ivory/70 uppercase transition-all duration-1000 ease-out md:mb-4",
+              "font-editorial mb-2 text-[2.5rem] leading-none tracking-tight text-ivory sm:text-4xl md:mb-3 md:text-5xl lg:text-6xl transition-all duration-1000 ease-out",
               heroRevealed ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0",
             )}
-            style={{ transitionDelay: "350ms" }}
+            style={{ transitionDelay: "280ms" }}
+          >
+            {BRAND.name}
+          </p>
+          <p
+            className={cn(
+              "mb-4 text-[11px] tracking-[0.32em] text-ivory/70 uppercase transition-all duration-1000 ease-out md:mb-5",
+              heroRevealed ? "translate-y-0 opacity-100" : "translate-y-6 opacity-0",
+            )}
+            style={{ transitionDelay: "380ms" }}
           >
             {BRAND.tagline}
           </p>
           <h1
             className={cn(
-              "font-editorial text-[2.75rem] leading-[0.92] tracking-tight text-ivory sm:text-5xl md:text-[4.5rem] md:leading-[0.9] lg:text-[5.75rem]",
+              "font-editorial text-[1.85rem] leading-[1.05] tracking-tight text-ivory/95 sm:text-3xl md:text-4xl md:leading-[1.05] lg:text-5xl",
               !heroRevealed && "opacity-0",
             )}
           >
@@ -110,8 +119,8 @@ export function Hero() {
             )}
             style={{ transitionDelay: "650ms" }}
           >
-            Ceramic planters curated by Implants Nursery — for rooms that feel considered. Packed in{" "}
-            {BRAND.city}, delivered across India.
+            Ceramic planters for rooms that feel considered. Packed in {BRAND.city}, delivered
+            across India.
           </p>
           <div
             className={cn(

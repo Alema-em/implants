@@ -92,7 +92,7 @@ function ProductPage() {
                   Packed in {BRAND.city}
                 </p>
                 <p className="mt-1.5 text-[12px] leading-relaxed text-charcoal/60">
-                  Each planter is inspected and wrapped before dispatch from Implants Nursery.{" "}
+                  Each planter is inspected and wrapped before dispatch from our Bareilly studio.{" "}
                   {BRAND.shippingNote}.
                 </p>
               </div>

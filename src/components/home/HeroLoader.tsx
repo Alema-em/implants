@@ -4,7 +4,7 @@ import { images } from "@/lib/images";
 import { useHomeExperience } from "@/context/home-experience-context";
 import { cn } from "@/lib/utils";
 
-const TIMELINE_MS = 3200;
+const TIMELINE_MS = 1400;
 const EXIT_MS = 650;
 
 function LoaderAudioBars() {
@@ -126,7 +126,7 @@ export function HeroLoader() {
               style={{ width: `${Math.min(100, progress * 1.15)}%` }}
             />
           </div>
-          <p className="loader-origin">Implants Nursery · {BRAND.city}</p>
+          <p className="loader-origin">{BRAND.name} · {BRAND.city}</p>
         </div>
 
         <div className="loader-split__aside">

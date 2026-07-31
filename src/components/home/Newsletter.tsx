@@ -41,28 +41,21 @@ export function Newsletter() {
           </Reveal>
 
           <Reveal delayMs={160}>
-            <form
-              onSubmit={(e) => e.preventDefault()}
-              className="mt-8 flex max-w-md flex-col gap-3 rounded-2xl border border-ivory/20 bg-ivory/10 p-4 backdrop-blur-sm sm:flex-row sm:items-center sm:p-2"
-            >
-              <input
-                type="email"
-                required
-                placeholder="your@address.com"
-                className="flex-1 bg-transparent px-3 py-3 text-sm placeholder:text-ivory/40 focus:outline-none"
-              />
-              <button
-                type="submit"
-                className="rounded-xl bg-ivory px-5 py-3 text-[10px] tracking-[0.2em] text-charcoal uppercase transition-transform duration-500 hover:-translate-y-0.5"
+            <p className="mt-8 max-w-md rounded-2xl border border-ivory/20 bg-ivory/10 px-5 py-4 text-[13px] leading-relaxed text-ivory/80 backdrop-blur-sm">
+              Newsletter opens with Volume 02. Meanwhile, write us at{" "}
+              <a
+                href={`mailto:${BRAND.supportEmail}`}
+                className="text-ivory underline-offset-2 hover:underline"
               >
-                Subscribe
-              </button>
-            </form>
+                {BRAND.supportEmail}
+              </a>
+              .
+            </p>
             <Link
               to="/shop"
               className="mt-6 inline-flex items-center gap-2 text-[11px] tracking-[0.2em] text-ivory/70 uppercase transition-colors hover:text-ivory"
             >
-              Or explore the collection →
+              Explore the collection →
             </Link>
           </Reveal>
         </div>

@@ -59,7 +59,7 @@ function ShopPage() {
           <p className="mt-5 max-w-lg text-[13px] leading-relaxed text-ivory/70 md:mt-6 md:text-sm">
             {spaceMeta
               ? spaceMeta.description
-              : `${BRAND.descriptor}. Curated by Implants Nursery, packed with care in ${BRAND.fullLocation}.`}
+              : `${BRAND.descriptor}. Packed with care in ${BRAND.fullLocation}.`}
           </p>
           <p className="mt-6 text-[11px] tracking-[0.2em] text-ivory/45 uppercase">
             {products.length} {products.length === 1 ? "piece" : "pieces"}

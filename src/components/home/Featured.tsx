@@ -7,8 +7,24 @@ import { images } from "@/lib/images";
 import { Reveal } from "@/components/ui/Reveal";
 import type { Product } from "@/types/product";
 
+/** Lead with photographed pieces so the client demo never opens on stock. */
+const FEATURED_ORDER = ["mehra-pot", "arka-urn", "sage-cylinder", "noor-vessel"] as const;
+
+function orderedCollection(): Product[] {
+  const rank = new Map(FEATURED_ORDER.map((slug, i) => [slug, i]));
+  return [...products].sort((a, b) => {
+    const ai = rank.get(a.slug as (typeof FEATURED_ORDER)[number]);
+    const bi = rank.get(b.slug as (typeof FEATURED_ORDER)[number]);
+    if (ai == null && bi == null) return 0;
+    if (ai == null) return 1;
+    if (bi == null) return -1;
+    return ai - bi;
+  });
+}
+
 export function Featured() {
   const scrollRef = useRef<HTMLDivElement>(null);
+  const collection = orderedCollection();
 
   const scroll = (dir: -1 | 1) => {
     const el = scrollRef.current;
@@ -25,7 +41,7 @@ export function Featured() {
         <Reveal>
           <header className="text-center">
             <h2 className="font-editorial text-[1.5rem] tracking-[0.12em] text-charcoal uppercase md:text-3xl">
-              Best selling planters
+              The collection
             </h2>
             <Link
               to="/shop"
@@ -58,7 +74,7 @@ export function Featured() {
             ref={scrollRef}
             className="collection-row -mx-5 flex gap-4 overflow-x-auto px-5 pb-1 md:mx-0 md:gap-5 md:px-0"
           >
-            {products.map((product) => (
+            {collection.map((product) => (
               <CollectionCard key={product.id} product={product} />
             ))}
           </div>
@@ -91,7 +107,7 @@ function CollectionCard({ product }: { product: Product }) {
           className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.04]"
           style={{ objectPosition: "50% 65%" }}
           onError={(e) => {
-            e.currentTarget.src = images.products.terra;
+            e.currentTarget.src = images.products.mehra;
           }}
         />
         {product.bestseller && (

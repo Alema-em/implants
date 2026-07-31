@@ -7,21 +7,21 @@ export const BRAND = {
   country: "India",
   location: "Bareilly, India",
   fullLocation: "Bareilly, Uttar Pradesh, India",
-  nurseryCredit: "A curated line from Implants Nursery",
+  nurseryCredit: "Packed with care in Bareilly",
   gstNote: "All prices inclusive of GST",
   shippingNote: "Ships across India",
   instagram: "implants.objects",
   pinterest: "implantsobjects",
   whatsapp: "", // add business number when ready
   supportEmail: "hello@implants.in",
-  supportPhone: "+91 98765 43210",
+  supportPhone: "", // add when ready — hide on contact until set
   supportHours: "Mon–Sat, 10am–6pm IST",
 } as const;
 
 export const SITE = {
   title: "IMPLANTS — Ceramic Planters & Objects for Living",
   description:
-    "Premium ceramic planters and quiet objects for considered homes. Curated by Implants Nursery, packed with care in Bareilly, India.",
+    "Premium ceramic planters and quiet objects for considered homes. Packed with care in Bareilly, shipped across India.",
   ogDescription:
-    "Ceramic planters & objects for living. Curated in Bareilly, shipped across India.",
+    "Ceramic planters & objects for living. Made for quiet rooms — shipped across India.",
 } as const;

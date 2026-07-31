@@ -32,13 +32,12 @@ export function Testimonials() {
         <Reveal>
           <header className="text-center">
             <h2 className="font-editorial text-[1.5rem] tracking-[0.12em] text-charcoal uppercase md:text-3xl">
-              Let customers speak for us
+              From early collectors
             </h2>
             <div className="mt-4 flex flex-col items-center gap-2">
               <Stars count={5} />
               <p className="text-[12px] text-charcoal/55">
-                <span className="font-medium text-charcoal">{REVIEW_SUMMARY.average}</span> from{" "}
-                {REVIEW_SUMMARY.count} reviews
+                Launch notes · {REVIEW_SUMMARY.average} average
               </p>
             </div>
           </header>

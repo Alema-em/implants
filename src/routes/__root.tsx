@@ -72,14 +72,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "description",
         content:
-          "Premium ceramic planters and quiet objects for considered homes. Curated by Implants Nursery, packed with care in Bareilly, India.",
+          "Premium ceramic planters and quiet objects for considered homes. Packed with care in Bareilly, India.",
       },
       { name: "author", content: "IMPLANTS" },
       { property: "og:title", content: "IMPLANTS — Ceramic Planters & Objects for Living" },
       {
         property: "og:description",
         content:
-          "Ceramic planters & objects for living. Curated in Bareilly, shipped across India. All prices inclusive of GST.",
+          "Ceramic planters & objects for living. Packed in Bareilly, shipped across India. All prices inclusive of GST.",
       },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -87,7 +87,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       {
         name: "twitter:description",
         content:
-          "Premium ceramic planters curated by Implants Nursery. Packed in Bareilly, shipped across India.",
+          "Premium ceramic planters for considered homes. Packed in Bareilly, shipped across India.",
       },
       {
         property: "og:image",
